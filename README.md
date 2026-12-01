@@ -1,7 +1,7 @@
 # Namaz Vakti KDE
 
 > [!IMPORTANT]
-> **This repository has been archived. Active development has moved to the unified monorepo:**
+> **Active development has moved to the unified monorepo:**
 > - **Main Repository:** https://github.com/alicontarli/namazvakti
 > - **KDE Plasma Source & Docs:** https://github.com/alicontarli/namazvakti/tree/main/kde
 > - **Downloads & Releases:** https://github.com/alicontarli/namazvakti/releases
