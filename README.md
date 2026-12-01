@@ -1,8 +1,10 @@
 # Namaz Vakti KDE
 
-> [!NOTE]
-> **This repository has been archived. Active development has moved to:**
-> **https://github.com/alicontarli/namazvakti**
+> [!IMPORTANT]
+> **This repository has been archived. Active development has moved to the unified monorepo:**
+> - **Main Repository:** https://github.com/alicontarli/namazvakti
+> - **KDE Plasma Source & Docs:** https://github.com/alicontarli/namazvakti/tree/main/kde
+> - **Downloads & Releases:** https://github.com/alicontarli/namazvakti/releases
 
 A simple, lightweight, and modern KDE Plasma 6 plasmoid (panel applet) that displays the next Islamic prayer time and its remaining countdown directly in the system status area.
 
